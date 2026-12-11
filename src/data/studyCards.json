@@ -1,0 +1,220 @@
+{
+  "flashcards": [
+    {
+      "id": "fc-1",
+      "subject": "tarih",
+      "front": "Osmanlı Devleti'nde ilk kez Batı tarzı ıslahatlar hangi dönemde başlamıştır?",
+      "back": "Lale Devri (1718 Pasarofça Antlaşması – 1730 Patrona Halil İsyanı)",
+      "tip": "Askeri alanda değil; matbaa, çiçek aşısı, itfaiye (Tulumbacılar) gibi kültürel ve sosyal alanlarda yapılmıştır."
+    },
+    {
+      "id": "fc-2",
+      "subject": "tarih",
+      "front": "Kurtuluş Savaşı'nda 'Hattı müdafaa yoktur, sathı müdafaa vardır' sözü hangi savaşta söylenmiştir?",
+      "back": "Sakarya Meydan Muharebesi (1921)",
+      "tip": "Bu zafer sonrası Mustafa Kemal'e TBMM tarafından Gazilik unvanı ve Mareşallik rütbesi verilmiştir."
+    },
+    {
+      "id": "fc-3",
+      "subject": "tarih",
+      "front": "TBMM'yi tanıyan ilk Müslüman devlet hangisidir?",
+      "back": "Afganistan (1921 Türk-Afgan Dostluk Antlaşması)",
+      "tip": "İlk tanıyan devlet Ermenistan (Gümrü), ilk büyük Avrupa devleti SSCB (Moskova), ilk İtilaf devleti Fransa (Ankara)."
+    },
+    {
+      "id": "fc-4",
+      "subject": "cografya",
+      "front": "Türkiye'de hem karstik hem tektonik kökenli olup en fazla endemik türe ev sahipliği yapan göl grubu nerededir?",
+      "back": "Göller Yöresi (Burdur, Eğirdir, Beyşehir, Salda)",
+      "tip": "Beyşehir Gölü Türkiye'nin en büyük tatlı su gölüdür."
+    },
+    {
+      "id": "fc-5",
+      "subject": "cografya",
+      "front": "Türkiye'de bor rezervlerinin yoğunlaştığı başlıca merkezler nerelerdir?",
+      "back": "Balıkesir (Bigadiç, Susurluk), Bursa (Mustafakemalpaşa), Kütahya (Emet), Eskişehir (Kırka)",
+      "tip": "Kodlama: BEBEK (Balıkesir, Eskişehir, Bursa, Emet-Kütahya)."
+    },
+    {
+      "id": "fc-6",
+      "subject": "cografya",
+      "front": "Türkiye'de rüzgar erozyonunun en şiddetli görüldüğü yer neresidir?",
+      "back": "Konya – Karapınar çevresi (İç Anadolu'nun güneyi)",
+      "tip": "Kurak iklim + bitki örtüsü cılızlığı + gevşek toprak yapısı temel sebeplerdir."
+    },
+    {
+      "id": "fc-7",
+      "subject": "vatandaslik",
+      "front": "1982 Anayasası'na göre TBMM kaç milletvekilinden oluşur ve seçimler kaç yılda bir yapılır?",
+      "back": "600 milletvekili • 5 yılda bir (Cumhurbaşkanlığı seçimi ile aynı gün)",
+      "tip": "2017 Anayasa değişikliği ile 550'den 600'e, 4 yıldan 5 yıla çıkarılmıştır."
+    },
+    {
+      "id": "fc-8",
+      "subject": "vatandaslik",
+      "front": "657 sayılı DMK'ye göre aday memurluk süresi en az ve en fazla ne kadardır?",
+      "back": "En az 1 yıl, en fazla 2 yıl",
+      "tip": "Adaylık süresi içinde temel eğitim, hazırlayıcı eğitim ve staj aşamaları tamamlanır."
+    },
+    {
+      "id": "fc-9",
+      "subject": "vatandaslik",
+      "front": "Anayasa Mahkemesi (AYM) kaç üyeden oluşur ve üyelerin görev süresi kaç yıldır?",
+      "back": "15 üye • 12 yıl (bir kişi iki kez seçilemez)",
+      "tip": "3 üyeyi TBMM, 12 üyeyi Cumhurbaşkanı seçer."
+    },
+    {
+      "id": "fc-10",
+      "subject": "guncel",
+      "front": "UNESCO Dünya Mirası Listesi'nde yer alan 'Sıfır Noktası' olarak bilinen arkeolojik alan hangisidir?",
+      "back": "Göbeklitepe (Şanlıurfa)",
+      "tip": "2018 yılında UNESCO Dünya Mirası Listesi'ne girmiştir."
+    },
+    {
+      "id": "fc-11",
+      "subject": "guncel",
+      "front": "Birleşmiş Milletler Güvenlik Konseyi'nin (BMGK) 5 daimi üyesi (FIRÇA) kimlerdir?",
+      "back": "Fransa, İngiltere, Rusya, Çin, ABD",
+      "tip": "Veto yetkisine sahip olan 5 ülke: FIRÇA kodlamasıyla kolayca hatırlanır."
+    },
+    {
+      "id": "fc-12",
+      "subject": "turkce",
+      "front": "'Ki' bağlacı hangi durumlarda kalıplaşarak bitişik yazılır?",
+      "back": "SOMBaHÇeMi: Sanki, Oysaki, Mademki, Belki, Halbuki, Çünkü, Meğerki, İllaki",
+      "tip": "Bunun dışındaki bağlaç olan 'ki' her zaman ayrı yazılır."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "q-1",
+      "subject": "tarih",
+      "question": "Aşağıdakilerden hangisi I. TBMM döneminde gerçekleştirilen inkılap hareketidir?",
+      "options": [
+        "Saltanatın kaldırılması",
+        "Cumhuriyetin ilanı",
+        "Halifeliğin kaldırılması",
+        "Medeni Kanun'un kabulü"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 Kasım 1922'de Saltanatın kaldırılması I. TBMM (1920-1923) tarafından yapılan tek inkılaptır."
+    },
+    {
+      "id": "q-2",
+      "subject": "cografya",
+      "question": "Türkiye'nin aşağıdaki akarsularından hangisi sınırlarımız dışından doğup ülkemizde denize dökülür?",
+      "options": [
+        "Kızılırmak",
+        "Asi Nehri",
+        "Sakarya Nehri",
+        "Büyük Menderes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Asi (Lübnan/Suriye) ve Meriç (Bulgaristan) nehirleri yurt dışından doğup Türkiye'den denize dökülür."
+    },
+    {
+      "id": "q-3",
+      "subject": "vatandaslik",
+      "question": "1982 Anayasası'na göre aşağıdakilerden hangisi Yüksek Mahkemeler arasında yer ALMAZ?",
+      "options": [
+        "Yargıtay",
+        "Danıştay",
+        "Sayıştay",
+        "Uyuşmazlık Mahkemesi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sayıştay, Anayasa'da yargı bölümünde düzenlenmesine rağmen Yüksek Mahkeme değildir; TBMM adına mali denetim yapar."
+    },
+    {
+      "id": "q-4",
+      "subject": "guncel",
+      "question": "Aşağıdaki şehirlerimizden hangisi UNESCO Yaratıcı Şehirler Ağı'nda 'Gastronomi' alanında yer almaktadır?",
+      "options": [
+        "Gaziantep",
+        "Kırşehir",
+        "Kütahya",
+        "Bursa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gaziantep (2015), Hatay (2017) ve Afyonkarahisar (2019) gastronomi; Kırşehir müzik; Kütahya zanaat alanındadır."
+    },
+    {
+      "id": "q-5",
+      "subject": "turkce",
+      "question": "Aşağıdaki birleşik sözcüklerden hangisinin yazımı YANLIŞTIR?",
+      "options": [
+        "Fark etmek",
+        "Terk etmek",
+        "Arz etmek",
+        "Affetmek -> Af etmek"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ses olayı (ünsüz türemesi) olduğu için 'affetmek' bitişik yazılır; 'af etmek' şeklinde ayrı yazılması yanlıştır."
+    },
+    {
+      "id": "q-6",
+      "subject": "tarih",
+      "question": "Türk tarihinde ilk kez kütüphane kuran ve yerleşik hayata geçen Türk devleti hangisidir?",
+      "options": [
+        "Asya Hun Devleti",
+        "I. Göktürk Devleti",
+        "Uygur Devleti",
+        "Karahanlılar"
+      ],
+      "correctIndex": 2,
+      "explanation": "Uygurlar, Manihaizm dininin de etkisiyle yerleşik hayata geçerek tarım, mimari, matbaa ve kütüphane kültürünü başlatmıştır."
+    },
+    {
+      "id": "q-7",
+      "subject": "cografya",
+      "question": "Aşağıdaki illerden hangisinde hem demiryolu ağı hem de aktif havalimanı birlikte bulunmamaktadır?",
+      "options": [
+        "Trabzon",
+        "Erzurum",
+        "Sivas",
+        "Malatya"
+      ],
+      "correctIndex": 0,
+      "explanation": "Doğu Karadeniz kıyı kuşağındaki Trabzon'da havalimanı bulunmakta ancak demiryolu bağlantısı henüz bulunmamaktadır."
+    },
+    {
+      "id": "q-8",
+      "subject": "vatandaslik",
+      "question": "657 sayılı Devlet Memurları Kanunu'na göre aşağıdakilerden hangisi memurlara verilen disiplin cezalarından biri DEĞİLDİR?",
+      "options": [
+        "Uyarma",
+        "Kınama",
+        "Aylıktan kesme",
+        "Görev yerini değiştirme"
+      ],
+      "correctIndex": 3,
+      "explanation": "DMK'deki 5 disiplin cezası: Uyarma, Kınama, Aylıktan Kesme, Kademe İlerlemesinin Durdurulması ve Devlet Memurluğundan Çıkarma'dır."
+    },
+    {
+      "id": "q-9",
+      "subject": "guncel",
+      "question": "Türk Devletleri Teşkilatı'nın (TDT) genel merkezi hangi şehirdedir?",
+      "options": [
+        "Astana",
+        "Bakü",
+        "İstanbul",
+        "Taşkent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Türk Devletleri Teşkilatı'nın (eski adıyla Türk Konseyi) Sekreteryası/Genel Merkezi İstanbul'dadır."
+    },
+    {
+      "id": "q-10",
+      "subject": "matematik",
+      "question": "Bir ürünün fiyatına önce %20 zam yapılıp ardından zamlı fiyat üzerinden %20 indirim yapılırsa ilk fiyata göre değişim ne olur?",
+      "options": [
+        "Değişmez",
+        "%4 azalır",
+        "%4 artar",
+        "%2 azalır"
+      ],
+      "correctIndex": 1,
+      "explanation": "100 TL -> %20 zamla 120 TL -> %20 indirimle (24 TL düşer) 96 TL olur. Yani ilk fiyata göre %4 azalır."
+    }
+  ]
+}

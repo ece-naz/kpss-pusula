@@ -1,0 +1,128 @@
+[
+  {
+    "code": "4001",
+    "title": "Herhangi Bir Lisans Programından Mezun Olmak",
+    "description": "Bölüm ayrımı olmaksızın 4 yıllık herhangi bir üniversite (lisans) diplomasına sahip tüm adayların tercih edebileceği genel kadro kodudur.",
+    "category": "Mezuniyet",
+    "levels": ["P3"]
+  },
+  {
+    "code": "3001",
+    "title": "Herhangi Bir Ön Lisans Programından Mezun Olmak",
+    "description": "Bölüm şartı aranmaksızın 2 yıllık herhangi bir meslek yüksekokulu (ön lisans) diplomasına sahip tüm adayların başvurabildiği genel koddur.",
+    "category": "Mezuniyet",
+    "levels": ["P93"]
+  },
+  {
+    "code": "2001",
+    "title": "Ortaöğretim Kurumlarının Herhangi Bir Alanından Mezun Olmak",
+    "description": "Düz lise, Anadolu lisesi veya meslek lisesi ayrımı olmaksızın herhangi bir lise mezununun tercih edebileceği genel ortaöğretim kodudur.",
+    "category": "Mezuniyet",
+    "levels": ["P94"]
+  },
+  {
+    "code": "6225",
+    "title": "MEB Onaylı Bilgisayar İşletmeni Sertifikası",
+    "description": "Millî Eğitim Bakanlığı onaylı bilgisayar işletmeni sertifikasına sahip olmak veya okulda (lise/üniversite) bilgisayar dersi aldığını transkriptle belgelemek şartıdır.",
+    "category": "Sertifika & Belge",
+    "levels": ["P3", "P93", "P94"]
+  },
+  {
+    "code": "7225",
+    "title": "Güvenlik Tahkikatının Olumlu Sonuçlanması",
+    "description": "Atama öncesinde ilgili kurum tarafından yapılacak güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması gerektiğini ifade eder.",
+    "category": "Özel Şart",
+    "levels": ["P3", "P93", "P94"]
+  },
+  {
+    "code": "7300",
+    "title": "Vardiyalı / Nöbetli Çalışma ve Sağlık Şartı",
+    "description": "Kadro görevini 24 saat esasına göre vardiyalı/nöbetli olarak ve arazi/saha şartlarında yürütmeye engel sağlık sorunu bulunmaması şartıdır.",
+    "category": "Özel Şart",
+    "levels": ["P3", "P93", "P94"]
+  },
+  {
+    "code": "6551",
+    "title": "Özel Güvenlik Görevlisi Kimlik Kartı (Silahlı/Silahsız)",
+    "description": "5188 sayılı Kanun kapsamında geçerlilik süresi dolmamış özel güvenlik görevlisi kimlik kartına sahip olma ve boy/kilo şartını karşılama koşuludur.",
+    "category": "Sertifika & Belge",
+    "levels": ["P93", "P94"]
+  },
+  {
+    "code": "4421",
+    "title": "Ekonomi, İktisat, İşletme, Maliye Mezuniyeti",
+    "description": "İktisat, İşletme, Maliye, Kamu Yönetimi gibi temel İİBF lisans programlarından mezun olan adayların tercih edebildiği bölüm kodudur.",
+    "category": "Mezuniyet",
+    "levels": ["P3"]
+  },
+  {
+    "code": "4431",
+    "title": "İşletme ve İlgili Lisans Programları",
+    "description": "İşletme, İşletmecilik, İşletme-Ekonomi, Yönetim ve Organizasyon gibi lisans bölümlerinden mezuniyet şartını ifade eder.",
+    "category": "Mezuniyet",
+    "levels": ["P3"]
+  },
+  {
+    "code": "4531",
+    "title": "Bilgisayar, Yazılım ve Bilişim Mühendisliği",
+    "description": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Bilişim Sistemleri Mühendisliği lisans mezunlarına özel teknik kadro kodudur.",
+    "category": "Mezuniyet",
+    "levels": ["P3"]
+  },
+  {
+    "code": "4611",
+    "title": "Elektrik ve Elektronik Mühendisliği",
+    "description": "Elektrik Mühendisliği, Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans programlarından mezun olmak şartıdır.",
+    "category": "Mezuniyet",
+    "levels": ["P3"]
+  },
+  {
+    "code": "3249",
+    "title": "Bilgisayar Programcılığı / Teknolojisi (Ön Lisans)",
+    "description": "Bilgisayar Programcılığı, Bilgisayar Teknolojisi veya İnternet ve Ağ Teknolojileri ön lisans programlarından mezun olma şartıdır.",
+    "category": "Mezuniyet",
+    "levels": ["P93"]
+  },
+  {
+    "code": "3173",
+    "title": "Büro Yönetimi ve Yönetici Asistanlığı (Ön Lisans)",
+    "description": "Büro Yönetimi, Büro Yönetimi ve Sekreterlik veya Yönetici Asistanlığı ön lisans programlarından mezuniyeti ifade eder.",
+    "category": "Mezuniyet",
+    "levels": ["P93"]
+  },
+  {
+    "code": "3003",
+    "title": "Adalet Ön Lisans Programı Mezuniyeti",
+    "description": "2 yıllık Adalet Meslek Yüksekokulu veya Adalet ön lisans programından mezun olan adayların başvurabileceği kadro kodudur.",
+    "category": "Mezuniyet",
+    "levels": ["P93"]
+  },
+  {
+    "code": "7322",
+    "title": "YDS / e-YDS En Az D Düzeyi (60+) Yabancı Dil",
+    "description": "Son 5 yıl içerisinde alınmış YDS veya eşdeğer sınavdan en az D düzeyinde (60 puan ve üzeri) İngilizce veya ilgili dil belgesi şartıdır.",
+    "category": "Dil & Ehliyet",
+    "levels": ["P3"]
+  },
+  {
+    "code": "6506",
+    "title": "B Sınıfı Sürücü Belgesi (Ehliyet)",
+    "description": "Tercih son günü itibarıyla en az B sınıfı geçerli sürücü belgesine sahip olmak gerektiğini belirtir.",
+    "category": "Dil & Ehliyet",
+    "levels": ["P3", "P93", "P94"]
+  },
+  {
+    "code": "7257",
+    "title": "Seyahat ve Arazide Çalışmaya Engel Hali Bulunmamak",
+    "description": "Görevi gereği şehir içi/dışı seyahat edebilme ve açık arazi koşullarında çalışabilme uygunluğunu ifade eder.",
+    "category": "Özel Şart",
+    "levels": ["P3", "P93", "P94"]
+  },
+  {
+    "code": "7113",
+    "title": "YDS En Az C Düzeyi (70+) Yabancı Dil",
+    "description": "Özellikle KİT mühendislik ve uzman yardımcılığı kadrolarında aranan, YDS'den en az 70 puan (C düzeyi) dil şartıdır.",
+    "category": "Dil & Ehliyet",
+    "levels": ["P3"]
+  }
+]

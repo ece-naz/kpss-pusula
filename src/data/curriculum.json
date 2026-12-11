@@ -1,0 +1,45 @@
+[
+  { "id": "tr-1", "subject": "turkce", "title": "Sözcükte ve Cümlede Anlam", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 6 },
+  { "id": "tr-2", "subject": "turkce", "title": "Paragrafta Anlam ve Yapı (Ana Düşünce, Akış)", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 14 },
+  { "id": "tr-3", "subject": "turkce", "title": "Ses Bilgisi, Yazım Kuralları ve Noktalama", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 8 },
+  { "id": "tr-4", "subject": "turkce", "title": "Sözcük Türleri ve Ekler (Dil Bilgisi)", "levels": ["P3", "P93", "P94"], "importance": "Orta", "estimatedHours": 10 },
+  { "id": "tr-5", "subject": "turkce", "title": "Cümlenin Ögeleri ve Cümle Türleri", "levels": ["P3", "P93", "P94"], "importance": "Orta", "estimatedHours": 6 },
+  { "id": "tr-6", "subject": "turkce", "title": "Anlatım Bozuklukları", "levels": ["P3", "P93", "P94"], "importance": "Düşük", "estimatedHours": 3 },
+  { "id": "tr-7", "subject": "turkce", "title": "Sözel Mantık ve Akıl Yürütme (Tablo / Sıralama)", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 10 },
+
+  { "id": "mat-1", "subject": "matematik", "title": "Temel Kavramlar, Sayı Basamakları ve Bölünebilme", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 10 },
+  { "id": "mat-2", "subject": "matematik", "title": "Rasyonel, Üslü ve Köklü Sayılar", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 10 },
+  { "id": "mat-3", "subject": "matematik", "title": "Çarpanlara Ayırma, Basit Eşitsizlik ve Mutlak Değer", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 9 },
+  { "id": "mat-4", "subject": "matematik", "title": "Oran-Orantı ve Denklem Çözme", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 7 },
+  { "id": "mat-5", "subject": "matematik", "title": "Sayı, Kesir, Yaş, Yüzde, Hareket ve İşçi Problemleri", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 18 },
+  { "id": "mat-6", "subject": "matematik", "title": "Kümeler, Fonksiyonlar ve İşlem-Modüler Aritmetik", "levels": ["P3", "P93", "P94"], "importance": "Orta", "estimatedHours": 8 },
+  { "id": "mat-7", "subject": "matematik", "title": "Permütasyon, Kombinasyon, Olasılık ve Grafik Okuma", "levels": ["P3", "P93", "P94"], "importance": "Orta", "estimatedHours": 8 },
+  { "id": "mat-8", "subject": "matematik", "title": "Sayısal Mantık ve Şekil-Yetenek Soruları", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 9 },
+  { "id": "mat-9", "subject": "matematik", "title": "Geometri (Üçgenler, Çokgenler, Çember, Analitik)", "levels": ["P3", "P93", "P94"], "importance": "Orta", "estimatedHours": 12 },
+
+  { "id": "tar-1", "subject": "tarih", "title": "İslamiyet Öncesi Türk Tarihi", "levels": ["P3", "P93", "P94"], "importance": "Orta", "estimatedHours": 5 },
+  { "id": "tar-2", "subject": "tarih", "title": "İlk Türk-İslam Devletleri ve Anadolu Selçuklu", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 7 },
+  { "id": "tar-3", "subject": "tarih", "title": "Osmanlı Devleti Kültür ve Medeniyeti", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 10 },
+  { "id": "tar-4", "subject": "tarih", "title": "Osmanlı Kuruluş, Yükselme, Duraklama ve Gerileme", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 11 },
+  { "id": "tar-5", "subject": "tarih", "title": "XIX. ve XX. Yüzyılda Osmanlı (Islahatlar ve Savaşlar)", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 10 },
+  { "id": "tar-6", "subject": "tarih", "title": "Kurtuluş Savaşı Hazırlık Dönemi ve Cepheler", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 12 },
+  { "id": "tar-7", "subject": "tarih", "title": "Atatürk İlke ve İnkılapları & Cumhuriyet Dönemi", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 10 },
+  { "id": "tar-8", "subject": "tarih", "title": "Çağdaş Türk ve Dünya Tarihi", "levels": ["P3", "P93", "P94"], "importance": "Orta", "estimatedHours": 8 },
+
+  { "id": "cog-1", "subject": "cografya", "title": "Türkiye'nin Coğrafi Konumu", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 4 },
+  { "id": "cog-2", "subject": "cografya", "title": "Türkiye'nin Yer Şekilleri (Dağlar, Ovalar, Akarsular)", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 9 },
+  { "id": "cog-3", "subject": "cografya", "title": "Türkiye'nin İklimi, Bitki Örtüsü ve Doğal Afetler", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 6 },
+  { "id": "cog-4", "subject": "cografya", "title": "Türkiye'de Nüfus ve Yerleşme", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 5 },
+  { "id": "cog-5", "subject": "cografya", "title": "Türkiye'de Tarım, Hayvancılık ve Ormancılık", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 7 },
+  { "id": "cog-6", "subject": "cografya", "title": "Türkiye'de Madenler, Enerji Kaynakları ve Sanayi", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 7 },
+  { "id": "cog-7", "subject": "cografya", "title": "Ulaşım, Ticaret, Turizm ve Bölgesel Kalkınma Projeleri", "levels": ["P3", "P93", "P94"], "importance": "Orta", "estimatedHours": 6 },
+
+  { "id": "vat-1", "subject": "vatandaslik", "title": "Hukukun Temel Kavramları", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 5 },
+  { "id": "vat-2", "subject": "vatandaslik", "title": "Türk Anayasa Tarihi ve 1982 Anayasası Temel İlkeleri", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 5 },
+  { "id": "vat-3", "subject": "vatandaslik", "title": "Yasama, Yürütme ve Yargı Organları", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 8 },
+  { "id": "vat-4", "subject": "vatandaslik", "title": "İdare Hukuku ve 657 Sayılı Devlet Memurları Kanunu", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 7 },
+
+  { "id": "gun-1", "subject": "guncel", "title": "Uluslararası Kuruluşlar (BM, NATO, AB, OECD, TDT)", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 4 },
+  { "id": "gun-2", "subject": "guncel", "title": "UNESCO Dünya Mirası ve Türkiye Kültür-Sanat", "levels": ["P3", "P93", "P94"], "importance": "Yüksek", "estimatedHours": 4 },
+  { "id": "gun-3", "subject": "guncel", "title": "Son 2 Yıl Bilim, Spor, Edebiyat ve Güncel Gelişmeler", "levels": ["P3", "P93", "P94"], "importance": "Orta", "estimatedHours": 5 }
+]

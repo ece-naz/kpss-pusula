@@ -1,0 +1,81 @@
+[
+  {
+    "id": "P3",
+    "label": "KPSS Lisans (P3)",
+    "shortLabel": "Lisans (P3)",
+    "puanTuru": "KPSSP3",
+    "description": "4 yıllık üniversite mezunları ve son sınıf öğrencileri için B Grubu kadro sınavı.",
+    "examDate": "2027-07-18T10:15:00+03:00",
+    "examName": "2027-KPSS Lisans (GY-GK)",
+    "coefficients": {
+      "base": 46.8,
+      "gyWeight": 0.448,
+      "gkWeight": 0.436
+    },
+    "generalCode": "4001",
+    "departments": [
+      "Herhangi Bir Lisans Bölümü (4001)",
+      "İktisadi ve İdari Bilimler (İİBF)",
+      "Bilgisayar / Yazılım Mühendisliği",
+      "Elektrik-Elektronik / Makine Mühendisliği",
+      "İnşaat / Çevre Mühendisliği",
+      "Hemşirelik / Sağlık Bilimleri",
+      "Hukuk",
+      "Psikoloji / Sosyal Hizmet",
+      "Eğitim Bilimleri / Öğretmenlik",
+      "Mimarlık / Şehir Planlama"
+    ]
+  },
+  {
+    "id": "P93",
+    "label": "KPSS Ön Lisans (P93)",
+    "shortLabel": "Ön Lisans (P93)",
+    "puanTuru": "KPSSP93",
+    "description": "2 yıllık meslek yüksekokulu (MYO) mezunları ve öğrencileri için merkezi sınav.",
+    "examDate": "2028-10-08T10:15:00+03:00",
+    "examName": "2028-KPSS Ön Lisans",
+    "coefficients": {
+      "base": 49.5,
+      "gyWeight": 0.422,
+      "gkWeight": 0.415
+    },
+    "generalCode": "3001",
+    "departments": [
+      "Herhangi Bir Ön Lisans Programı (3001)",
+      "Büro Yönetimi ve Yönetici Asistanlığı",
+      "Bilgisayar Programcılığı",
+      "Elektrik / Elektronik Teknolojisi",
+      "Tıbbi Dokümantasyon ve Sekreterlik",
+      "İlk ve Acil Yardım (Paramedik)",
+      "Muhasebe ve Vergi Uygulamaları",
+      "Adalet",
+      "İnşaat / Harita Teknolojisi",
+      "Özel Güvenlik ve Koruma"
+    ]
+  },
+  {
+    "id": "P94",
+    "label": "KPSS Ortaöğretim (P94)",
+    "shortLabel": "Ortaöğretim (P94)",
+    "puanTuru": "KPSSP94",
+    "description": "Lise ve meslek lisesi mezunları/öğrencileri için kamu personeli seçme sınavı.",
+    "examDate": "2028-11-12T10:15:00+03:00",
+    "examName": "2028-KPSS Ortaöğretim",
+    "coefficients": {
+      "base": 51.2,
+      "gyWeight": 0.41,
+      "gkWeight": 0.402
+    },
+    "generalCode": "2001",
+    "departments": [
+      "Herhangi Bir Ortaöğretim Kurumu (2001)",
+      "Bilişim Teknolojileri Alanı",
+      "Elektrik-Elektronik Teknolojisi Alanı",
+      "Sağlık Hizmetleri / Hemşirelik Yardımcılığı",
+      "Muhasebe ve Finansman Alanı",
+      "Makine / Metal Teknolojisi Alanı",
+      "Adalet Alanı",
+      "Büro Yönetimi Alanı"
+    ]
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "ann-01",
+    "title": "KPSS-2026/2 Merkezi Atama Tercih Kılavuzu Yayımlandı",
+    "institution": "ÖSYM",
+    "category": "Merkezi Atama",
+    "levels": ["P3", "P93", "P94"],
+    "publishedDate": "2026-12-04",
+    "isUrgent": true,
+    "verifiedSource": true,
+    "summary4": {
+      "sonBasvuruTarihi": "24 Aralık 2026 - 23:59",
+      "istenenPuanTuru": "KPSS P3, P93, P94 (2026)",
+      "kontenjanSayisi": "2.480 Kadro (KİT + Bakanlık)",
+      "ozelSartlar": "4001/3001/2001 genel + 6225, 7225, 7300"
+    },
+    "fullText": "Bazı kamu kurum ve kuruluşlarının kadro ve pozisyonlarına 2026 KPSS puanları ile merkezi yerleştirme yapmak amacıyla KPSS-2026/2 Tercih Kılavuzu ÖSYM tarafından yayımlanmıştır. Adaylar tercihlerini ÖSYM Aday İşlemleri Sistemi (AİS) üzerinden T.C. Kimlik Numaraları ve şifreleriyle gerçekleştirebilecektir. KİT pozisyonlarında 399 sayılı KHK hükümleri uygulanacak olup, mülakat yapılmaksızın doğrudan puan üstünlüğüne göre yerleştirme yapılacaktır.",
+    "quotaDistribution": [
+      { "title": "Mühendis / Mimar / Uzman", "level": "P3", "count": 640, "minScoreRequirement": "P3 Puan Üstünlüğü" },
+      { "title": "Memur / VHKİ / Bilgisayar İşletmeni", "level": "P3", "count": 780, "minScoreRequirement": "P3 Puan Üstünlüğü" },
+      { "title": "Tekniker / Büro Personeli", "level": "P93", "count": 790, "minScoreRequirement": "P93 Puan Üstünlüğü" },
+      { "title": "Teknisyen / Şoför / Destek", "level": "P94", "count": 270, "minScoreRequirement": "P94 Puan Üstünlüğü" }
+    ],
+    "officialUrl": "https://ais.osym.gov.tr",
+    "officialUrlLabel": "ÖSYM AİS Tercih Ekranına Git"
+  },
+  {
+    "id": "ann-02",
+    "title": "Sağlık Bakanlığı 12.500 Sözleşmeli Sağlık Personeli Alımı",
+    "institution": "T.C. Sağlık Bakanlığı",
+    "category": "Sözleşmeli Alım",
+    "levels": ["P3", "P93", "P94"],
+    "publishedDate": "2026-12-01",
+    "isUrgent": true,
+    "verifiedSource": true,
+    "summary4": {
+      "sonBasvuruTarihi": "19 Aralık 2026",
+      "istenenPuanTuru": "KPSS P3, P93, P94",
+      "kontenjanSayisi": "12.500 Sözleşmeli (4/B)",
+      "ozelSartlar": "Mülakatsız, ÖSYM KPSS-2026/5 ile yerleşim"
+    },
+    "fullText": "Sağlık Bakanlığı taşra teşkilatı hizmet birimlerinde istihdam edilmek üzere 657 sayılı Kanunun 4/B maddesi kapsamında 12.500 sözleşmeli sağlık personeli alınacaktır. Yerleştirmeler mülakat olmaksızın ÖSYM tarafından yayımlanan KPSS-2026/5 tercih kılavuzu üzerinden puan sıralamasına göre yapılacaktır. Hemşire, Paramedik, Tıbbi Sekreter, Ebe ve Sağlık Teknikeri branşlarında geniş kontenjan ayrılmıştır.",
+    "quotaDistribution": [
+      { "title": "Hemşire (Lisans)", "level": "P3", "count": 5800, "minScoreRequirement": "KPSSP3" },
+      { "title": "Tıbbi Sekreter & Paramedik", "level": "P93", "count": 4900, "minScoreRequirement": "KPSSP93" },
+      { "title": "Sağlık Teknisyeni / Hemşire Yrd.", "level": "P94", "count": 1800, "minScoreRequirement": "KPSSP94" }
+    ],
+    "officialUrl": "https://yhgm.saglik.gov.tr",
+    "officialUrlLabel": "Sağlık Bakanlığı YHGM Sayfasına Git"
+  },
+  {
+    "id": "ann-03",
+    "title": "Adalet Bakanlığı Zabıt Katibi, Mübaşir ve İKM Alım İlanı",
+    "institution": "T.C. Adalet Bakanlığı",
+    "category": "Sözleşmeli Alım",
+    "levels": ["P3", "P93", "P94"],
+    "publishedDate": "2026-11-28",
+    "isUrgent": false,
+    "verifiedSource": true,
+    "summary4": {
+      "sonBasvuruTarihi": "28 Aralık 2026",
+      "istenenPuanTuru": "KPSS P3, P93, P94 (En az 70)",
+      "kontenjanSayisi": "4.200 Sözleşmeli Personel",
+      "ozelSartlar": "Klavye uygulama (90 kelime) + Sözlü sınav"
+    },
+    "fullText": "Adalet Bakanlığı merkez ve taşra teşkilatı ile Ceza ve Tevkifevleri Genel Müdürlüğü bünyesinde görevlendirilmek üzere 4/B sözleşmeli Zabıt Katibi, İnfaz ve Koruma Memuru, Mübaşir ve Destek Personeli alımı yapılacaktır. Başvurular Kariyer Kapısı (kariyerkapisi.gov.tr) ve Adalet Bakanlığı resmi duyuruları üzerinden e-Devlet şifresi ile alınacaktır. Zabıt Katipliği için 3 dakikada en az 90 kelime hatasız yazma şartı aranmaktadır.",
+    "quotaDistribution": [
+      { "title": "Zabıt Katibi (Lisans/Ön Lisans/Lise)", "level": "P93", "count": 1950, "minScoreRequirement": "En az 70 Puan" },
+      { "title": "İnfaz ve Koruma Memuru (İKM)", "level": "P94", "count": 1650, "minScoreRequirement": "En az 70 Puan" },
+      { "title": "Mübaşir & Büro Personeli", "level": "P3", "count": 600, "minScoreRequirement": "En az 70 Puan" }
+    ],
+    "officialUrl": "https://www.adalet.gov.tr",
+    "officialUrlLabel": "Adalet Bakanlığı Resmi Sayfasına Git"
+  },
+  {
+    "id": "ann-04",
+    "title": "2027-KPSS Sınav Takvimi ve Başvuru Tarihleri Açıklandı",
+    "institution": "ÖSYM",
+    "category": "ÖSYM Duyurusu",
+    "levels": ["P3"],
+    "publishedDate": "2026-11-22",
+    "isUrgent": false,
+    "verifiedSource": true,
+    "summary4": {
+      "sonBasvuruTarihi": "Başvurular: Mayıs 2027",
+      "istenenPuanTuru": "KPSS Lisans (GY-GK, Alan, ÖABT)",
+      "kontenjanSayisi": "Tüm Lisans Adayları",
+      "ozelSartlar": "Tek yıllarda sadece Lisans oturumları yapılır"
+    },
+    "fullText": "ÖSYM 2027 Sınav Takvimi resmen yayımlandı. 2027 yılında Kamu Personel Seçme Sınavı (KPSS) yalnızca Lisans düzeyinde (Genel Yetenek-Genel Kültür, Eğitim Bilimleri, Alan Bilgisi ve ÖABT) gerçekleştirilecektir. 2027-KPSS Lisans Genel Yetenek-Genel Kültür oturumu 18 Temmuz 2027 Pazar günü saat 10:15'te uygulanacaktır. Ön Lisans ve Ortaöğretim oturumları ise çift yıl olan 2028 sonbaharında yapılacaktır.",
+    "quotaDistribution": [
+      { "title": "GY-GK Oturumu (120 Soru / 130 Dk)", "level": "P3", "count": 120, "minScoreRequirement": "Lisans Mezunu / Son Sınıf" }
+    ],
+    "officialUrl": "https://www.osym.gov.tr",
+    "officialUrlLabel": "ÖSYM Sınav Takvimini Aç"
+  },
+  {
+    "id": "ann-05",
+    "title": "Gençlik ve Spor Bakanlığı Yurt Yönetim & Güvenlik Personeli Alımı",
+    "institution": "Gençlik ve Spor Bakanlığı",
+    "category": "Sözleşmeli Alım",
+    "levels": ["P3", "P93", "P94"],
+    "publishedDate": "2026-11-19",
+    "isUrgent": false,
+    "verifiedSource": true,
+    "summary4": {
+      "sonBasvuruTarihi": "22 Aralık 2026",
+      "istenenPuanTuru": "KPSS P3 (60+), P93 (60+), P94 (60+)",
+      "kontenjanSayisi": "1.850 Sözleşmeli Personel",
+      "ozelSartlar": "Mülakatsız, KPSS puan sırasına göre atama"
+    },
+    "fullText": "Gençlik ve Spor Bakanlığı taşra teşkilatı KYK yurt müdürlüklerinde görevlendirilmek üzere Yurt Yönetim Personeli, Koruma ve Güvenlik Görevlisi ile Bakım-Onarım Destek Personeli alınacaktır. Yerleştirmeler sözlü sınav yapılmaksızın doğrudan KPSS puan üstünlüğüne göre Kariyer Kapısı üzerinden gerçekleştirilecektir.",
+    "quotaDistribution": [
+      { "title": "Yurt Yönetim Personeli", "level": "P3", "count": 750, "minScoreRequirement": "KPSSP3 (60+)" },
+      { "title": "Koruma ve Güvenlik Görevlisi", "level": "P93", "count": 650, "minScoreRequirement": "KPSSP93 + 6551 Kart" },
+      { "title": "Destek Personeli (Temizlik / Bakım)", "level": "P94", "count": 450, "minScoreRequirement": "KPSSP94 (60+)" }
+    ],
+    "officialUrl": "https://kariyerkapisi.gov.tr",
+    "officialUrlLabel": "Kariyer Kapısı Başvuru Ekranına Git"
+  },
+  {
+    "id": "ann-06",
+    "title": "TEİAŞ 399 KİT Mühendis ve Tekniker Alım Kılavuz Bilgileri",
+    "institution": "TEİAŞ",
+    "category": "Kılavuz",
+    "levels": ["P3", "P93"],
+    "publishedDate": "2026-11-14",
+    "isUrgent": false,
+    "verifiedSource": true,
+    "summary4": {
+      "sonBasvuruTarihi": "KPSS-2026/2 ile Eş Zamanlı",
+      "istenenPuanTuru": "KPSS P3 ve P93",
+      "kontenjanSayisi": "415 KİT Pozisyonu",
+      "ozelSartlar": "YDS C/D (7113/7322), 7300 vardiya şartı"
+    },
+    "fullText": "Türkiye Elektrik İletim A.Ş. (TEİAŞ) bünyesinde 399 sayılı KHK'ye tabi sözleşmeli Mühendis ve Tekniker kadroları için aranan nitelik kodları ve taban puan rehberi güncellenmiştir. KİT kadrolarında arazi tazminatı ve yabancı dil ödemeleri başlangıç maaşlarını önemli ölçüde artırmaktadır.",
+    "quotaDistribution": [
+      { "title": "Mühendis (Elektrik / Bilgisayar / İnşaat)", "level": "P3", "count": 215, "minScoreRequirement": "KPSSP3 + YDS" },
+      { "title": "Tekniker (Elektrik / Elektronik)", "level": "P93", "count": 200, "minScoreRequirement": "KPSSP93 + 7300" }
+    ],
+    "officialUrl": "https://www.teias.gov.tr",
+    "officialUrlLabel": "TEİAŞ Resmi Duyuru Sayfasına Git"
+  },
+  {
+    "id": "ann-07",
+    "title": "Gelir İdaresi Başkanlığı (GİB) Gelir Uzman Yardımcısı (GUY) İlanı",
+    "institution": "Hazine ve Maliye Bakanlığı",
+    "category": "Sözleşmeli Alım",
+    "levels": ["P3"],
+    "publishedDate": "2026-11-10",
+    "isUrgent": false,
+    "verifiedSource": true,
+    "summary4": {
+      "sonBasvuruTarihi": "30 Aralık 2026",
+      "istenenPuanTuru": "KPSS P3 / P48 (En az 70)",
+      "kontenjanSayisi": "1.200 Kadrolu (4/A)",
+      "ozelSartlar": "İİBF / Hukuk mezuniyeti, yazılı + sözlü sınav"
+    },
+    "fullText": "Gelir İdaresi Başkanlığı taşra teşkilatında görevlendirilmek üzere 1.200 Gelir Uzman Yardımcısı alınacaktır. Adaylar il bazında tercih yapacak olup, ilan edilen kadronun 5 katı aday yazılı sınava davet edilecektir. 35 yaşını doldurmamış olmak ve ilgili lisans bölümlerinden mezun olmak gerekmektedir.",
+    "quotaDistribution": [
+      { "title": "Gelir Uzman Yardımcısı (İstanbul/Ankara/İzmir)", "level": "P3", "count": 720, "minScoreRequirement": "En az 70 Puan" },
+      { "title": "Gelir Uzman Yardımcısı (Diğer İller)", "level": "P3", "count": 480, "minScoreRequirement": "En az 70 Puan" }
+    ],
+    "officialUrl": "https://www.gib.gov.tr",
+    "officialUrlLabel": "GİB Resmi Başvuru Sayfasına Git"
+  },
+  {
+    "id": "ann-08",
+    "title": "ÖSYM Nitelik Kodları ve Tercih İşlemleri Güncel Kılavuzu",
+    "institution": "ÖSYM",
+    "category": "Kılavuz",
+    "levels": ["P3", "P93", "P94"],
+    "publishedDate": "2026-11-05",
+    "isUrgent": false,
+    "verifiedSource": true,
+    "summary4": {
+      "sonBasvuruTarihi": "Sürekli Referans",
+      "istenenPuanTuru": "Tüm KPSS B Grubu Puanları",
+      "kontenjanSayisi": "30 Tercih Hakkı",
+      "ozelSartlar": "Mezuniyet tarihi tercih son günü itibarıyla geçerli"
+    },
+    "fullText": "Merkezi yerleştirmelerde adayların en sık yaptığı hataların başında nitelik kodlarını eksik incelemek gelmektedir. Özellikle 6225 (Bilgisayar Sertifikası), 7225 (Güvenlik Soruşturması) ve 6506 (B Sınıfı Ehliyet) kodlarının belgeleri tercih tarihinin son günü itibarıyla hazır olmalıdır. Yanlış nitelik kodu ile yerleşen adayların atamaları kurumlarca iptal edilmekte ve puanları bir sonraki yerleştirmede yanmaktadır.",
+    "quotaDistribution": [
+      { "title": "Lisans Genel Kod (4001)", "level": "P3", "count": 30, "minScoreRequirement": "Maks. 30 Tercih" },
+      { "title": "Ön Lisans Genel Kod (3001)", "level": "P93", "count": 30, "minScoreRequirement": "Maks. 30 Tercih" },
+      { "title": "Ortaöğretim Genel Kod (2001)", "level": "P94", "count": 30, "minScoreRequirement": "Maks. 30 Tercih" }
+    ],
+    "officialUrl": "https://www.osym.gov.tr",
+    "officialUrlLabel": "ÖSYM Kılavuz Sayfasına Git"
+  }
+]
